@@ -1,0 +1,566 @@
+[
+  {
+    "category": "Leave Policy",
+    "question": "How many casual leaves do I get?",
+    "answer": "Employees are entitled to 8 Casual Leaves per year.",
+    "keywords": ["casual leave", "cl", "leave"]
+  },
+  {
+    "category": "Leave Policy",
+    "question": "What is earned leave?",
+    "answer": "Earned Leave is accumulated based on service rules and may be availed with prior approval.",
+    "keywords": ["earned leave", "el", "leave"]
+  },
+  {
+    "category": "Medical Leave",
+    "question": "How can I apply for medical leave?",
+    "answer": "Submit a leave application along with a valid medical certificate to the HR department.",
+    "keywords": ["medical leave", "sick leave", "doctor certificate"]
+  },
+  {
+    "category": "Attendance",
+    "question": "What are the office timings?",
+    "answer": "Regular office timings are from 8:00 AM to 5:00 PM unless otherwise notified.",
+    "keywords": ["office timing", "working hours", "attendance"]
+  },
+  {
+    "category": "Attendance",
+    "question": "What happens if I am late?",
+    "answer": "Repeated late attendance may be recorded and handled as per organizational rules.",
+    "keywords": ["late", "attendance", "delay"]
+  },
+  {
+    "category": "Employee Services",
+    "question": "How do I get my employee ID card?",
+    "answer": "Employee ID cards are issued after completion of joining formalities and verification.",
+    "keywords": ["employee id", "id card", "joining"]
+  },
+  {
+    "category": "Salary",
+    "question": "When is salary credited?",
+    "answer": "Salary is generally credited at the end of each month as per payroll schedule.",
+    "keywords": ["salary", "pay", "credit"]
+  },
+  {
+    "category": "Provident Fund",
+    "question": "What is provident fund?",
+    "answer": "Provident Fund is a retirement savings scheme where both employee and employer contribute as per government rules.",
+    "keywords": ["pf", "provident fund", "retirement"]
+  },
+  {
+    "category": "Internship",
+    "question": "How can I obtain my internship certificate?",
+    "answer": "Internship certificates are issued after successful completion of internship requirements and approval from the concerned department.",
+    "keywords": ["internship certificate", "certificate", "intern"]
+  },
+  {
+    "category": "Internship",
+    "question": "What is the internship duration?",
+    "answer": "Internship duration depends on the academic institution and approval from the organization.",
+    "keywords": ["internship duration", "internship period", "intern"]
+  },
+  {
+    "category": "Administrative",
+    "question": "How can I contact HR?",
+    "answer": "You may contact the HR department during office hours through official communication channels.",
+    "keywords": ["hr", "contact", "help"]
+  },
+  {
+    "category": "Administrative",
+    "question": "How do I report a complaint?",
+    "answer": "Complaints may be submitted through the prescribed grievance procedure or directly to HR.",
+    "keywords": ["complaint", "grievance", "report"]
+  },
+  {
+    "category": "Safety",
+    "question": "What safety rules should employees follow?",
+    "answer": "Employees must follow all safety instructions, wear required protective equipment, and report hazards immediately.",
+    "keywords": ["safety", "ppe", "hazard"]
+  },
+  {
+    "category": "Medical",
+    "question": "Are medical facilities available?",
+    "answer": "Basic medical facilities and emergency support are available as per organizational provisions.",
+    "keywords": ["medical", "health", "hospital"]
+  },
+  {
+    "category": "Training",
+    "question": "Are training programs conducted for employees?",
+    "answer": "Yes, employees may participate in technical, safety, and skill-development training programs.",
+    "keywords": ["training", "skill development", "learning"]
+  },
+{
+  "category": "Casual Leave",
+  "question": "How many casual leaves are available in a year?",
+  "answer": "Employees are entitled to casual leave as per organizational leave rules.",
+  "keywords": ["casual leave", "cl", "leave"]
+},
+{
+  "category": "Casual Leave",
+  "question": "Can casual leave be carried forward?",
+  "answer": "Casual leave generally cannot be carried forward to the next year.",
+  "keywords": ["carry forward", "casual leave"]
+},
+{
+  "category": "Casual Leave",
+  "question": "Can I combine casual leave with earned leave?",
+  "answer": "Combination of leave types is subject to approval and organizational rules.",
+  "keywords": ["combine leave", "casual leave", "earned leave"]
+},
+{
+  "category": "Earned Leave",
+  "question": "What is earned leave?",
+  "answer": "Earned leave is accumulated based on service and can be availed with prior approval.",
+  "keywords": ["earned leave", "el"]
+},
+{
+  "category": "Earned Leave",
+  "question": "How is earned leave calculated?",
+  "answer": "Earned leave is calculated according to applicable service rules and attendance records.",
+  "keywords": ["earned leave calculation", "el"]
+},
+{
+  "category": "Earned Leave",
+  "question": "Can earned leave be encashed?",
+  "answer": "Leave encashment is allowed according to organizational policy and applicable regulations.",
+  "keywords": ["leave encashment", "earned leave"]
+},
+{
+  "category": "Medical Leave",
+  "question": "Is a medical certificate required for sick leave?",
+  "answer": "A medical certificate may be required for extended medical leave.",
+  "keywords": ["medical certificate", "sick leave"]
+},
+{
+  "category": "Medical Leave",
+  "question": "How many medical leaves are allowed?",
+  "answer": "Medical leave entitlement is governed by applicable service rules.",
+  "keywords": ["medical leave", "sick leave"]
+},
+{
+  "category": "Medical Leave",
+  "question": "Can medical leave be extended?",
+  "answer": "Medical leave may be extended with proper medical documentation and approval.",
+  "keywords": ["extend medical leave"]
+},
+{
+  "category": "Maternity Leave",
+  "question": "What is the maternity leave policy?",
+  "answer": "Eligible employees may avail maternity leave as per government and organizational regulations.",
+  "keywords": ["maternity leave"]
+},
+{
+  "category": "Maternity Leave",
+  "question": "How do I apply for maternity leave?",
+  "answer": "Submit a formal application with supporting medical documents to HR.",
+  "keywords": ["apply maternity leave"]
+},
+{
+  "category": "Paternity Leave",
+  "question": "Is paternity leave available?",
+  "answer": "Eligible employees may avail paternity leave according to applicable rules.",
+  "keywords": ["paternity leave"]
+},
+{
+  "category": "Attendance",
+  "question": "How is attendance recorded?",
+  "answer": "Attendance is recorded through the approved attendance management system.",
+  "keywords": ["attendance", "biometric"]
+},
+{
+  "category": "Attendance",
+  "question": "What happens if attendance is not marked?",
+  "answer": "Employees should report attendance discrepancies to HR immediately.",
+  "keywords": ["attendance missing"]
+},
+{
+  "category": "Attendance",
+  "question": "Can attendance records be corrected?",
+  "answer": "Attendance corrections may be requested through the prescribed procedure.",
+  "keywords": ["attendance correction"]
+},
+{
+  "category": "Office Timings",
+  "question": "What are the general office timings?",
+  "answer": "General office timings are notified by the administration and may vary by department.",
+  "keywords": ["office timing", "working hours"]
+},
+{
+  "category": "Office Timings",
+  "question": "Are flexible working hours available?",
+  "answer": "Flexible working arrangements depend on departmental requirements and approval.",
+  "keywords": ["flexible hours"]
+},
+{
+  "category": "Shift Timings",
+  "question": "What are shift timings?",
+  "answer": "Shift timings are determined by operational requirements and communicated by management.",
+  "keywords": ["shift", "shift timing"]
+},
+{
+  "category": "Salary",
+  "question": "How can I check my salary details?",
+  "answer": "Salary details can be obtained from the payroll or HR department.",
+  "keywords": ["salary details", "pay"]
+},
+{
+  "category": "Salary",
+  "question": "What should I do if salary is delayed?",
+  "answer": "Contact the payroll or HR department for assistance regarding salary issues.",
+  "keywords": ["salary delayed"]
+},
+{
+  "category": "Provident Fund",
+  "question": "How can I check my PF balance?",
+  "answer": "PF balance can be checked through the appropriate provident fund system or office.",
+  "keywords": ["pf balance", "provident fund"]
+},
+{
+  "category": "Provident Fund",
+  "question": "Can I withdraw PF?",
+  "answer": "PF withdrawal is subject to applicable government rules and eligibility conditions.",
+  "keywords": ["pf withdrawal"]
+},
+{
+  "category": "Gratuity",
+  "question": "What is gratuity?",
+  "answer": "Gratuity is a retirement benefit payable to eligible employees as per applicable regulations.",
+  "keywords": ["gratuity"]
+},
+{
+  "category": "Pension",
+  "question": "Who is eligible for pension benefits?",
+  "answer": "Pension eligibility is determined by applicable service and pension regulations.",
+  "keywords": ["pension eligibility"]
+},
+{
+  "category": "Medical Reimbursement",
+  "question": "How do I claim medical reimbursement?",
+  "answer": "Submit the reimbursement form along with supporting medical bills and documents.",
+  "keywords": ["medical reimbursement"]
+},
+{
+  "category": "Travel Allowance",
+  "question": "Can I claim travel allowance?",
+  "answer": "Travel allowance claims are processed according to approved travel policies.",
+  "keywords": ["travel allowance", "ta"]
+},
+{
+  "category": "Dearness Allowance",
+  "question": "What is dearness allowance?",
+  "answer": "Dearness allowance is provided to offset the impact of inflation as per government rules.",
+  "keywords": ["da", "dearness allowance"]
+},
+{
+  "category": "Internship",
+  "question": "Is attendance mandatory for interns?",
+  "answer": "Yes, interns are expected to maintain attendance as prescribed by their department.",
+  "keywords": ["intern attendance"]
+},
+{
+  "category": "Internship",
+  "question": "How is intern performance evaluated?",
+  "answer": "Intern performance is evaluated based on attendance, conduct, learning, and project work.",
+  "keywords": ["intern evaluation"]
+},
+{
+  "category": "Internship",
+  "question": "How do I submit my internship project?",
+  "answer": "Submit your project report to the assigned mentor or department before the deadline.",
+  "keywords": ["project submission", "internship project"]
+},
+{
+  "category": "Child Care Leave",
+  "question": "What is Child Care Leave?",
+  "answer": "Child Care Leave may be granted to eligible employees for the care of their children as per applicable rules.",
+  "keywords": ["child care leave", "ccl"]
+},
+{
+  "category": "Child Care Leave",
+  "question": "Who can apply for Child Care Leave?",
+  "answer": "Eligible employees may apply for Child Care Leave according to organizational regulations.",
+  "keywords": ["child care leave eligibility"]
+},
+{
+  "category": "Half Pay Leave",
+  "question": "What is Half Pay Leave?",
+  "answer": "Half Pay Leave is a type of leave granted under applicable service rules with salary benefits as prescribed.",
+  "keywords": ["half pay leave", "hpl"]
+},
+{
+  "category": "Half Pay Leave",
+  "question": "Can Half Pay Leave be converted?",
+  "answer": "Conversion of Half Pay Leave is subject to organizational policies and approval.",
+  "keywords": ["convert half pay leave"]
+},
+{
+  "category": "Leave Encashment",
+  "question": "What is leave encashment?",
+  "answer": "Leave encashment allows eligible employees to receive payment for accumulated leave as per rules.",
+  "keywords": ["leave encashment"]
+},
+{
+  "category": "Leave Encashment",
+  "question": "When can leave encashment be claimed?",
+  "answer": "Leave encashment may be claimed according to applicable service regulations.",
+  "keywords": ["claim leave encashment"]
+},
+{
+  "category": "Holiday Rules",
+  "question": "Where can I find the holiday list?",
+  "answer": "The annual holiday list is published by the administration department.",
+  "keywords": ["holiday list", "gazetted holiday"]
+},
+{
+  "category": "Holiday Rules",
+  "question": "Are national holidays mandatory?",
+  "answer": "National holidays are observed according to government notifications and organizational policy.",
+  "keywords": ["national holiday"]
+},
+{
+  "category": "Employee Services",
+  "question": "How do I update my employee records?",
+  "answer": "Employee records may be updated by submitting the required documents to HR.",
+  "keywords": ["employee record update"]
+},
+{
+  "category": "Employee Services",
+  "question": "What documents are required for joining?",
+  "answer": "Required documents typically include identity proof, educational certificates, and appointment documents.",
+  "keywords": ["joining documents"]
+},
+{
+  "category": "Employee Services",
+  "question": "How can I obtain a duplicate ID card?",
+  "answer": "A duplicate ID card can be requested through the administration department.",
+  "keywords": ["duplicate id card"]
+},
+{
+  "category": "Joining Procedure",
+  "question": "What are the joining formalities?",
+  "answer": "Joining formalities include document verification, registration, and administrative approvals.",
+  "keywords": ["joining formalities"]
+},
+{
+  "category": "Joining Procedure",
+  "question": "How long does the joining process take?",
+  "answer": "The joining process duration depends on verification and departmental requirements.",
+  "keywords": ["joining process"]
+},
+{
+  "category": "Gate Pass",
+  "question": "How do I apply for a gate pass?",
+  "answer": "Gate passes are issued through the authorized administrative procedure.",
+  "keywords": ["gate pass"]
+},
+{
+  "category": "Gate Pass",
+  "question": "Is gate pass approval required?",
+  "answer": "Yes, gate pass issuance generally requires approval from the authorized authority.",
+  "keywords": ["gate pass approval"]
+},
+{
+  "category": "Visitor Pass",
+  "question": "How can visitors obtain a pass?",
+  "answer": "Visitors must provide identification and follow the visitor registration process.",
+  "keywords": ["visitor pass"]
+},
+{
+  "category": "Visitor Pass",
+  "question": "Can visitors enter without approval?",
+  "answer": "Visitor access is subject to security clearance and approval procedures.",
+  "keywords": ["visitor approval"]
+},
+{
+  "category": "HR Contact",
+  "question": "When can I contact HR?",
+  "answer": "HR can be contacted during official working hours.",
+  "keywords": ["contact hr"]
+},
+{
+  "category": "HR Contact",
+  "question": "Can HR help with leave issues?",
+  "answer": "Yes, HR assists employees with leave-related queries and procedures.",
+  "keywords": ["leave issue", "hr help"]
+},
+{
+  "category": "IT Support",
+  "question": "How do I contact IT support?",
+  "answer": "IT support requests should be submitted through the approved support channel.",
+  "keywords": ["it support"]
+},
+{
+  "category": "IT Support",
+  "question": "What should I do if my system is not working?",
+  "answer": "Report the issue to the IT support team immediately.",
+  "keywords": ["computer issue", "system problem"]
+},
+{
+  "category": "IT Support",
+  "question": "Can I request software installation?",
+  "answer": "Software installation requests must be approved and processed by IT support.",
+  "keywords": ["software installation"]
+},
+{
+  "category": "Complaint Procedure",
+  "question": "How do I submit a grievance?",
+  "answer": "Employees may submit grievances through the prescribed complaint procedure.",
+  "keywords": ["grievance", "complaint"]
+},
+{
+  "category": "Complaint Procedure",
+  "question": "Will complaints remain confidential?",
+  "answer": "Complaints are handled according to organizational confidentiality policies.",
+  "keywords": ["confidential complaint"]
+},
+{
+  "category": "Safety Rules",
+  "question": "Is wearing PPE mandatory?",
+  "answer": "Yes, required personal protective equipment must be worn in designated areas.",
+  "keywords": ["ppe", "safety equipment"]
+},
+{
+  "category": "Safety Rules",
+  "question": "What should I do during an emergency?",
+  "answer": "Follow emergency procedures and instructions from safety personnel.",
+  "keywords": ["emergency", "safety"]
+},
+{
+  "category": "Safety Rules",
+  "question": "How can I report a safety hazard?",
+  "answer": "Report hazards immediately to your supervisor or safety officer.",
+  "keywords": ["hazard reporting"]
+},
+{
+  "category": "Security Rules",
+  "question": "Are employees required to carry ID cards?",
+  "answer": "Employees should carry valid identification while on premises.",
+  "keywords": ["id card", "security"]
+},
+{
+  "category": "Security Rules",
+  "question": "Can photography be restricted in certain areas?",
+  "answer": "Yes, photography restrictions may apply in designated secure areas.",
+  "keywords": ["photography restriction"]
+},
+{
+  "category": "Security Rules",
+  "question": "What should I do if I lose my ID card?",
+  "answer": "Report the loss immediately to the administration department.",
+  "keywords": ["lost id card"]
+},
+{
+  "category": "Medical Facilities",
+  "question": "Are first-aid facilities available?",
+  "answer": "Basic first-aid facilities are available as per organizational provisions.",
+  "keywords": ["first aid"]
+},
+{
+  "category": "Medical Facilities",
+  "question": "Where can I get emergency medical assistance?",
+  "answer": "Emergency medical assistance can be obtained through designated medical facilities.",
+  "keywords": ["emergency medical"]
+},
+{
+  "category": "Training Programs",
+  "question": "Are safety training programs conducted?",
+  "answer": "Yes, safety training programs are conducted periodically.",
+  "keywords": ["safety training"]
+},
+{
+  "category": "Training Programs",
+  "question": "Can employees attend skill development programs?",
+  "answer": "Employees may participate in approved skill development programs.",
+  "keywords": ["skill development"]
+},
+{
+  "category": "Training Programs",
+  "question": "Are interns allowed in training sessions?",
+  "answer": "Intern participation depends on departmental approval and training requirements.",
+  "keywords": ["intern training"]
+},
+{
+  "category": "Internship",
+  "question": "Can interns receive a No Objection Certificate?",
+  "answer": "NOCs may be issued subject to successful completion of internship requirements.",
+  "keywords": ["noc", "intern"]
+},
+{
+  "category": "Internship",
+  "question": "Who evaluates internship projects?",
+  "answer": "Internship projects are evaluated by the assigned mentor or department.",
+  "keywords": ["project evaluation"]
+},
+{
+  "category": "Internship",
+  "question": "Is project submission mandatory?",
+  "answer": "Yes, project submission is generally required for successful internship completion.",
+  "keywords": ["project submission"]
+},
+{
+  "category": "Salary",
+  "question": "Can salary slips be requested from HR?",
+  "answer": "Salary slips may be obtained through the payroll or HR department.",
+  "keywords": ["salary slip"]
+},
+{
+  "category": "Salary",
+  "question": "What deductions may appear in salary?",
+  "answer": "Salary deductions may include taxes, provident fund contributions, and other authorized deductions.",
+  "keywords": ["salary deduction"]
+},
+{
+  "category": "Provident Fund",
+  "question": "Is PF contribution mandatory?",
+  "answer": "PF contribution is governed by applicable statutory regulations.",
+  "keywords": ["pf contribution"]
+},
+{
+  "category": "Gratuity",
+  "question": "How is gratuity calculated?",
+  "answer": "Gratuity calculation is based on applicable legal provisions and service duration.",
+  "keywords": ["gratuity calculation"]
+},
+{
+  "category": "Pension",
+  "question": "How can I obtain pension information?",
+  "answer": "Pension-related information can be obtained from the concerned department.",
+  "keywords": ["pension information"]
+},
+{
+  "category": "Travel Allowance",
+  "question": "What documents are needed for travel claims?",
+  "answer": "Travel claims generally require tickets, bills, and approved travel documents.",
+  "keywords": ["travel claim"]
+},
+{
+  "category": "Medical Reimbursement",
+  "question": "Are original medical bills required?",
+  "answer": "Yes, original supporting documents may be required for reimbursement processing.",
+  "keywords": ["medical bills"]
+},
+{
+  "category": "Administrative",
+  "question": "How do I update my contact information?",
+  "answer": "Submit updated details and supporting documents to HR for record updates.",
+  "keywords": ["update contact information"]
+},
+{
+  "category": "Administrative",
+  "question": "Can employees request official certificates?",
+  "answer": "Official certificates may be issued upon approval and verification.",
+  "keywords": ["official certificate"]
+},
+{
+  "category": "Administrative",
+  "question": "How do I obtain an employment verification letter?",
+  "answer": "Employment verification requests should be submitted through HR.",
+  "keywords": ["employment verification"]
+},
+{
+  "category": "Administrative",
+  "question": "Who should I contact for administrative support?",
+  "answer": "Administrative support requests may be directed to the concerned administration office.",
+  "keywords": ["administrative support"]
+}
+]

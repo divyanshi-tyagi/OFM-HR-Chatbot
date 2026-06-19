@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFM HR Assistant Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo-section">
+            <img src="images/logo.png" alt="OFM Logo" class="logo-img">            
+            <h3>HR Assistant</h3>
+        </div>
+
+        <nav class="sidebar-menu">
+
+    <button id="homeBtn" class="menu-item active">🏠 Home</button>
+
+<button id="policiesBtn" class="menu-item">📋 HR Policies</button>
+
+<button id="leaveBtn" class="menu-item">🏖 Leave Information</button>
+
+<button id="benefitsBtn" class="menu-item">💰 Employee Benefits</button>
+
+<button id="internBtn" class="menu-item">🎓 Internship Help</button>
+
+<button id="aboutBtn" class="menu-item">ℹ About</button>
+
+</nav>
+        <div class="sidebar-actions">
+
+            <button id="clearChatBtn" class="action-btn">
+                🗑 Clear Chat
+            </button>
+            <button id="exportChatBtn" class="control-btn">
+                📄 Export Chat
+            </button>
+
+            <button id="themeToggleBtn" class="action-btn">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div>
+                <h1>
+                    Ordnance Factory Muradnagar
+                </h1>
+
+                <p>
+                    HR Assistant Chatbot
+                </p>
+            </div>
+
+        </header>
+
+        
+        <!-- Search -->
+        <section class="search-section">
+
+            <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search HR FAQs..."
+            >
+
+        </section>
+
+        <!-- Category Results -->
+<section id="categorySection" class="category-section hidden">
+
+    <h3 id="categoryTitle">
+        Category
+    </h3>
+
+    <div id="categoryContent">
+
+    </div>
+
+</section>
+        <!-- Quick FAQ Buttons -->
+        <section class="quick-faqs">
+            
+
+            <button class="faq-btn">
+                Casual Leave
+            </button>
+
+            <button class="faq-btn">
+                Medical Leave
+            </button>
+
+            <button class="faq-btn">
+                Salary
+            </button>
+
+            <button class="faq-btn">
+                Internship Certificate
+            </button>
+
+            <button class="faq-btn">
+                Attendance
+            </button>
+
+        </section>
+
+        <!-- Chat Area -->
+        <section
+                id="chatContainer"
+                class="chat-container">
+
+            <div class="bot-message">
+
+                <div class="message-content">
+
+                    Hello! Welcome to the OFM HR Assistant.
+
+                    <br><br>
+
+                    Ask me about:
+
+                    <ul>
+                        <li>Leave Policies</li>
+                        <li>Attendance Rules</li>
+                        <li>Salary Information</li>
+                        <li>Internship Queries</li>
+                        <li>Employee Services</li>
+                    </ul>
+
+                </div>
+
+                <div class="timestamp">
+                    System
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Typing Indicator -->
+        <div
+                id="typingIndicator"
+                class="typing-indicator hidden">
+
+            Bot is typing...
+
+        </div>
+
+        <!-- Input Section -->
+        <section class="input-section">
+
+            <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type your HR question..."
+            >
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            Internship Project - HR Assistant Chatbot
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
